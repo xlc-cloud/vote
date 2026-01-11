@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南昌中学2026校园代表选举 - 投票</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div style="text-align: right; margin-bottom: 10px;">
+        <span id="userInfo" style="font-size: 16px; font-weight: bold;"></span>
+        <button class="btn" style="padding: 8px 15px; font-size: 14px; margin-left: 10px;" id="logoutBtn">退出登录</button>
+    </div>
+    
+    <div style="text-align: center; font-size: 18px; margin-bottom: 20px;">
+        剩余投票次数：<span id="remainingVotes" style="color: #dc3545; font-weight: bold;">0</span>次
+    </div>
+
+    <div class="vote-container" id="voteContainer">
+        <h2 class="vote-title">南昌中学2026年度校园代表人物候选人</h2>
+        
+        <!-- 候选人1 -->
+        <div class="candidate" data-id="1">
+            <img src="https://i.imgs.ovh/2026/01/08/yZB0ep.jpeg" alt="候选人1照片" class="candidate-img" onerror="alert('候选人1图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">周心玉</div>
+                <div class="candidate-desc">文化生 | 曾获南昌市三好学生、全国中学生英语能力竞赛一等奖 </div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+
+        <!-- 候选人2 -->
+        <div class="candidate" data-id="2">
+            <img src="https://i.imgs.ovh/2026/01/08/yZxdTt.jpeg" alt="候选人2照片" class="candidate-img" onerror="alert('候选人2图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">郑如雪</div>
+                <div class="candidate-desc">文化生 | 曾获全国中学生作文大赛三等奖、曾获江西省青少年美术大赛银奖</div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+
+        <!-- 候选人3 -->
+        <div class="candidate" data-id="3">
+            <img src="https://i.imgs.ovh/2026/01/08/yZB7K6.jpeg" alt="候选人3照片" class="candidate-img" onerror="alert('候选人3图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">李楚煊</div>
+                <div class="candidate-desc">民乐艺术生 | 曾获多次代表南昌中学进行民乐团展演比赛，两次获得一等奖</div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+
+        <!-- 候选人4 -->
+        <div class="candidate" data-id="4">
+            <img src="https://i.imgs.ovh/2026/01/08/yZBOgd.jpeg" alt="候选人4照片" class="candidate-img" onerror="alert('候选人4图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">施煜航</div>
+                <div class="candidate-desc">文化生 | 曾获校园歌手大赛二等奖、钢琴十级， 多次主持校园活动</div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+
+        <!-- 候选人5 -->
+        <div class="candidate" data-id="5">
+            <img src="https://i.imgs.ovh/2026/01/08/yZBaN0.jpeg" alt="候选人5照片" class="candidate-img" onerror="alert('候选人5图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">张浩杰</div>
+                <div class="candidate-desc">书法艺术生 | 校辩论赛最佳辩手 ，校文学社社长，文笔优秀</div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+
+        <!-- 候选人6 -->
+        <div class="candidate" data-id="6">
+            <img src="https://i.imgs.ovh/2026/01/08/yZBcUY.jpeg" alt="候选人6照片" class="candidate-img" onerror="alert('候选人6图片链接无效，请检查！');">
+            <div class="candidate-info">
+                <div class="candidate-name">黄佳丰</div>
+                <div class="candidate-desc">民乐艺术生 | 曾获多次代表南昌中学进行民乐团展演比赛，校园艺术节乐器类金奖</div>
+            </div>
+            <div class="candidate-votes">票数：<span class="vote-num">0</span></div>
+        </div>
+    </div>
+
+    <!-- 提示框 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="../api/mock-data.js"></script>
+    <script src="../js/vote.js"></script>
+</body>
+</html>

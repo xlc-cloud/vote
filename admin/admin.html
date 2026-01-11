@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南昌中学2026校园代表选举 - 管理员后台</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <h2 class="admin-title">南昌中学2026校园代表选举 - 管理员后台</h2>
+        
+        <div class="admin-tabs">
+            <div class="admin-tab active" data-tab="pending">待审核用户</div>
+            <div class="admin-tab" data-tab="approved">已审核用户</div>
+            <div class="admin-tab" data-tab="votes">候选人票数</div>
+        </div>
+
+        <!-- 待审核用户面板 -->
+        <div class="admin-panel" id="pendingPanel">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>账号</th>
+                        <th>密码</th>
+                        <th>备注（班级+姓名）</th>
+                        <th>提交时间</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="pendingTableBody">
+                    <!-- 动态渲染 -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 已审核用户面板 -->
+        <div class="admin-panel" id="approvedPanel" style="display: none;">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>账号</th>
+                        <th>密码</th>
+                        <th>备注（班级+姓名）</th>
+                        <th>剩余投票次数</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="approvedTableBody">
+                    <!-- 动态渲染 -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 候选人票数面板 -->
+        <div class="admin-panel" id="votesPanel" style="display: none;">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>候选人ID</th>
+                        <th>候选人姓名</th>
+                        <th>当前票数</th>
+                        <th>修改票数</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="votesTableBody">
+                    <!-- 动态渲染 -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 提示框 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="../api/mock-data.js"></script>
+    <script src="./admin.js"></script>
+</body>
+</html>

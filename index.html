@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南昌中学2026校园代表选举 - 登录</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="form-container" id="loginForm">
+        <h2 class="form-title">用户登录</h2>
+        <input type="text" class="form-input" id="loginUsername" placeholder="请输入账号">
+        <input type="password" class="form-input" id="loginPassword" placeholder="请输入密码">
+        <div class="tips error" id="loginError"></div>
+        <div class="form-btn-group">
+            <button class="btn form-btn" id="loginBtn">登录</button>
+            <button class="btn form-btn cancel" id="toRegisterBtn">注册</button>
+        </div>
+        <div style="text-align: center; margin-top: 15px;">
+            <button class="btn form-btn" style="padding: 8px 15px; font-size: 14px;" id="toAdminBtn">管理员入口</button>
+        </div>
+    </div>
+
+    <div class="form-container" id="registerForm" style="display: none;">
+        <h2 class="form-title">用户注册</h2>
+        <input type="text" class="form-input" id="regUsername" placeholder="请设置账号">
+        <input type="password" class="form-input" id="regPassword" placeholder="请设置密码">
+        <input type="text" class="form-input" id="regRemark" placeholder="请填写班级+姓名（例：高一1班 张三）">
+        <div class="tips error" id="regError"></div>
+        <div class="tips success" id="regSuccess"></div>
+        <div class="form-btn-group">
+            <button class="btn form-btn cancel" id="backLoginBtn">返回登录</button>
+            <button class="btn form-btn" id="registerBtn">提交注册</button>
+        </div>
+    </div>
+
+    <!-- 提示框 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="./api/mock-data.js"></script>
+    <script src="./js/login.js"></script>
+</body>
+</html>

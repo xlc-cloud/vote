@@ -1,0 +1,14 @@
+{
+  "name": "nczx-vote-system",
+  "version": "1.0.0",
+  "description": "南昌中学投票系统（后端持久化版）",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5"
+  }
+}
